@@ -1,0 +1,29 @@
+{
+  "network": "BSC testnet",
+  "chainId": 97,
+  "deployer": "0xf65d77C617F6EDeC360d840F22B80a9e6850A9f2",
+  "deployedAt": "2026-12-15T12:40:36.737Z",
+  "contracts": {
+    "DIGP": "0xf0fEc2685E1c959d0Eb8F90E73f6B0EF3205d1B6",
+    "MarketingVesting": "0x910f3dc8fA93661079B70AfB144112c8B1F54dbE",
+    "TeamVesting": "0xa0310361317d98A35A56dbf8Eb4a0dA61300F912",
+    "LPLock": "0x15C91eA09c72eEab0Cd4c012F5ba523A99feCB7c"
+  },
+  "note": "Testnet only. Testnet DIGP has no monetary value and is not for sale. Mainnet deployment pending independent audit.",
+  "transactions": {
+    "MarketingVesting": "0xe52289f0dc009eadf5eeb855160af4b3972da6fbbcaaec16c0e28d8c579457ec",
+    "TeamVesting": "0x56f526a85185678cd0896bb80657bec43b4b1d415adc01e61e0ebf040130ee6a",
+    "DIGP": "0x9fa949eed195b59f0f46636cdfbd65d8d4cae360586712847df86ea3df6a5a37",
+    "LPLock": "0x6726a72ea5561a68007b4d31fc33f87eb908aa7d6bb906a249826377a27ad50c"
+  },
+  "verified": {
+    "eth_getCode_bytes": {
+      "DIGP": 1449,
+      "MarketingVesting": 1402,
+      "TeamVesting": 1402,
+      "LPLock": 1218
+    },
+    "deployerBalanceAfter": "0.0397659599 tBNB",
+    "gasUsedTotal": "0.0001584697 tBNB"
+  }
+}
